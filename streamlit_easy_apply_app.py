@@ -49,21 +49,13 @@ APP_TITLE = "Easy Apply JobFinder"
 LOGO_PATH = "logo.svg"
 
 DEFAULT_SEARCH_TERMS = [
-    "machine learning engineer",
-    "ai engineer",
-    "ai ml engineer",
-    "genai engineer",
-    "llm engineer",
-    "rag engineer",
-    "applied machine learning engineer",
-    "ml engineer",
-    "data scientist",
-    "data engineer",
-    "analytics engineer",
-    "data analyst",
-    "business intelligence analyst",
-    "python developer",
-    "software engineer",
+    "⁠Data Engineer", 
+    ⁠⁠⁠"Cloud Data Engineer",
+    ⁠⁠⁠"ETL Developer",
+    ⁠⁠⁠"Data Platform Engineer",
+    ⁠⁠⁠"Data Warehouse Engineer",
+    ⁠⁠⁠"Big Data Engineer",
+    ⁠⁠⁠"Analytics Engineer",
 ]
 
 DEFAULT_SELECTED_SEARCH_TERMS = DEFAULT_SEARCH_TERMS.copy()
