@@ -50,9 +50,9 @@ LOGO_PATH = "logo.svg"
 
 DEFAULT_SEARCH_TERMS = [
     "⁠Data Engineer", 
-    ⁠⁠⁠"Cloud Data Engineer",
-    ⁠⁠⁠"ETL Developer",
-    ⁠⁠⁠"Data Platform Engineer",
+     ⁠⁠⁠"Cloud Data Engineer",
+     ⁠⁠⁠"ETL Developer",
+     ⁠⁠⁠"Data Platform Engineer",
     ⁠⁠⁠"Data Warehouse Engineer",
     ⁠⁠⁠"Big Data Engineer",
     ⁠⁠⁠"Analytics Engineer",
