@@ -49,13 +49,13 @@ APP_TITLE = "Easy Apply JobFinder"
 LOGO_PATH = "logo.svg"
 
 DEFAULT_SEARCH_TERMS = [
-    "⁠Data Engineer", 
-     ⁠⁠⁠"Cloud Data Engineer",
-     ⁠⁠⁠"ETL Developer",
-     ⁠⁠⁠"Data Platform Engineer",
-    ⁠⁠⁠"Data Warehouse Engineer",
-    ⁠⁠⁠"Big Data Engineer",
-    ⁠⁠⁠"Analytics Engineer",
+    "Data Engineer",
+    "Cloud Data Engineer",
+    "ETL Developer",
+    "Data Platform Engineer",
+    "Data Warehouse Engineer",
+    "Big Data Engineer",
+    "Analytics Engineer",
 ]
 
 DEFAULT_SELECTED_SEARCH_TERMS = DEFAULT_SEARCH_TERMS.copy()
